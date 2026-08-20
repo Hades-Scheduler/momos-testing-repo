@@ -1,0 +1,11 @@
+# Node
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+
+# Go
+server/server
+/tmp/
+
+# Editor / OS
+.DS_Store

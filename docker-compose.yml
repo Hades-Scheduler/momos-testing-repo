@@ -1,0 +1,16 @@
+services:
+  server:
+    build: ./server
+    environment:
+      LISTEN_ADDR: ":8080"
+    expose:
+      - "8080"
+    restart: unless-stopped
+
+  web:
+    build: ./web
+    depends_on:
+      - server
+    ports:
+      - "8080:80"
+    restart: unless-stopped
